@@ -1,0 +1,59 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    "link": "https://example.com/project-1",
+    "tag": {
+      "ar": "برنامج سطح المكتب",
+      "fr": "Logiciel Bureau",
+      "en": "Desktop App"
+    },
+    "title": {
+      "ar": "مسير المخزون والمبيعات",
+      "fr": "Gestionnaire de Stock & Ventes",
+      "en": "Inventory & Sales Manager"
+    },
+    "desc": {
+      "ar": "برنامج خفيف وسريع لإدارة المحلات التجارية، تتبع الديون، والفواتير بدون تعقيد.",
+      "fr": "Logiciel rapide et simple pour gérer votre magasin, le stock et les crédits clients.",
+      "en": "Fast and lightweight desktop software to manage shop inventory, sales, and customer credits."
+    }
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
+    "link": "https://example.com/project-2",
+    "tag": {
+      "ar": "تطبيق أندرويد",
+      "fr": "Application Android",
+      "en": "Android App"
+    },
+    "title": {
+      "ar": "أداة التخطيط السريع",
+      "fr": "Outil de Planification Rapide",
+      "en": "Quick Planner Utility"
+    },
+    "desc": {
+      "ar": "تطبيق أندرويد مجاني يعمل بدون إنترنت لتنظيم المهام اليومية وحساب التكاليف بدقة.",
+      "fr": "Application Android hors-ligne gratuite pour organiser vos tâches et calculer vos coûts.",
+      "en": "Free offline Android app to organize daily tasks and calculate project costs accurately."
+    }
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    "link": "https://example.com/project-3",
+    "tag": {
+      "ar": "خدمة ويب",
+      "fr": "Outil Web",
+      "en": "Web Tool"
+    },
+    "title": {
+      "ar": "منصة الأدوات المباشرة",
+      "fr": "Plateforme d'Outils en Ligne",
+      "en": "Online Utilities Hub"
+    },
+    "desc": {
+      "ar": "مجموعة أدوات مجانية تعمل مباشرة من المتصفح دون الحاجة لتثبيت أي برنامج.",
+      "fr": "Collection d'outils gratuits utilisables directement depuis votre navigateur sans installation.",
+      "en": "Collection of free browser-based utilities ready to use instantly with zero installation."
+    }
+  }
+]
