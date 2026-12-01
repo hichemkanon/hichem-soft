@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hichem Soft | أدوات وتطبيقات رقمية</title>
+  <title>Hichem Soft DZ | أدوات وتطبيقات رقمية</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -48,7 +48,6 @@
       padding: 0 20px;
     }
 
-    /* Navbar */
     header {
       padding: 22px 0;
       border-bottom: 1px solid var(--border);
@@ -116,7 +115,6 @@
       box-shadow: 0 2px 10px var(--primary-glow);
     }
 
-    /* Hero Section */
     .hero {
       padding: 80px 0 60px;
       text-align: center;
@@ -201,7 +199,6 @@
       background: var(--surface-hover);
     }
 
-    /* Projects Section / View */
     #projects-view {
       display: none;
       padding: 40px 0 80px;
@@ -304,6 +301,12 @@
       gap: 6px;
     }
 
+    .status-msg {
+      color: var(--muted);
+      font-size: 1rem;
+      padding: 20px 0;
+    }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 28px 0;
@@ -320,7 +323,7 @@
     <div class="container nav">
       <div class="brand">
         <div class="brand-badge">HS</div>
-        <span>Hichem Soft</span>
+        <span>Hichem Soft DZ</span>
       </div>
       <div class="lang-switch">
         <button class="lang-btn active" onclick="setLang('ar')">العربية</button>
@@ -331,7 +334,6 @@
   </header>
 
   <main class="container">
-    <!-- Hero Section -->
     <section class="hero" id="home-view">
       <div class="pill" id="hero-badge">تلمسان • الجزائر — حلول برمجية عملية</div>
       <h1 id="hero-title">أدوات وتطبيقات ذكية تسهل عملك اليومي</h1>
@@ -349,7 +351,6 @@
       </div>
     </section>
 
-    <!-- Projects Page Section -->
     <section id="projects-view">
       <div class="section-header">
         <h2 id="projects-heading">قائمة المشاريع والأدوات</h2>
@@ -361,61 +362,11 @@
 
   <footer>
     <div class="container" id="footer-text">
-      © 2026 Hichem Soft — تلمسان، الجزائر. جميع الحقوق محفوظة.
+      © 2026 Hichem Soft DZ — تلمسان، الجزائر. جميع الحقوق محفوظة.
     </div>
   </footer>
 
   <script>
-    // 1. عدّل قائمة مشاريعك هنا (الاسم، الوصف، الصورة، والرابط عند النقر)
-    const PROJECTS = [
-      {
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
-        link: "https://example.com/project-1",
-        tag: { ar: "برنامج سطح المكتب", fr: "Logiciel Bureau", en: "Desktop App" },
-        title: {
-          ar: "مسير المخزون والمبيعات",
-          fr: "Gestionnaire de Stock & Ventes",
-          en: "Inventory & Sales Manager"
-        },
-        desc: {
-          ar: "برنامج خفيف وسريع لإدارة المحلات التجارية، تتبع الديون، والفواتير بدون تعقيد.",
-          fr: "Logiciel rapide et simple pour gérer votre magasin, le stock et les crédits clients.",
-          en: "Fast and lightweight desktop software to manage shop inventory, sales, and customer credits."
-        }
-      },
-      {
-        image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
-        link: "https://example.com/project-2",
-        tag: { ar: "تطبيق أندرويد", fr: "Application Android", en: "Android App" },
-        title: {
-          ar: "أداة التخطيط السريع",
-          fr: "Outil de Planification Rapide",
-          en: "Quick Planner Utility"
-        },
-        desc: {
-          ar: "تطبيق أندرويد مجاني يعمل بدون إنترنت لتنظيم المهام اليومية وحساب التكاليف بدقة.",
-          fr: "Application Android hors-ligne gratuite pour organiser vos tâches et calculer vos coûts.",
-          en: "Free offline Android app to organize daily tasks and calculate project costs accurately."
-        }
-      },
-      {
-        image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
-        link: "https://example.com/project-3",
-        tag: { ar: "خدمة ويب", fr: "Outil Web", en: "Web Tool" },
-        title: {
-          ar: "منصة الأدوات المباشرة",
-          fr: "Plateforme d'Outils en Ligne",
-          en: "Online Utilities Hub"
-        },
-        desc: {
-          ar: "مجموعة أدوات مجانية تعمل مباشرة من المتصفح دون الحاجة لتثبيت أي برنامج.",
-          fr: "Collection d'outils gratuits utilisables directement depuis votre navigateur sans installation.",
-          en: "Collection of free browser-based utilities ready to use instantly with zero installation."
-        }
-      }
-    ];
-
-    // 2. ترجمات الواجهة
     const I18N = {
       ar: {
         dir: "rtl",
@@ -427,7 +378,9 @@
         projectsHeading: "قائمة المشاريع والأدوات",
         btnBack: "← العودة للرئيسية",
         openText: "فتح المشروع / التحميل ←",
-        footer: "© 2026 Hichem Soft — تلمسان، الجزائر. جميع الحقوق محفوظة."
+        loading: "جاري تحميل الأدوات...",
+        loadError: "تعذر تحميل قائمة الأدوات من tools.json.",
+        footer: "© 2026 Hichem Soft DZ — تلمسان، الجزائر. جميع الحقوق محفوظة."
       },
       fr: {
         dir: "ltr",
@@ -439,7 +392,9 @@
         projectsHeading: "Liste des Projets & Outils",
         btnBack: "← Retour à l'accueil",
         openText: "Ouvrir le projet →",
-        footer: "© 2026 Hichem Soft — Tlemcen, Algérie. Tous droits réservés."
+        loading: "Chargement des outils...",
+        loadError: "Impossible de charger tools.json.",
+        footer: "© 2026 Hichem Soft DZ — Tlemcen, Algérie. Tous droits réservés."
       },
       en: {
         dir: "ltr",
@@ -451,26 +406,57 @@
         projectsHeading: "Projects & Tools Directory",
         btnBack: "← Back to Home",
         openText: "Open Project →",
-        footer: "© 2026 Hichem Soft — Tlemcen, Algeria. All rights reserved."
+        loading: "Loading tools...",
+        loadError: "Failed to load tools from tools.json.",
+        footer: "© 2026 Hichem Soft DZ — Tlemcen, Algeria. All rights reserved."
       }
     };
 
     let currentLang = "ar";
+    let projectsData = [];
+    let hasLoadError = false;
+
+    async function loadProjects() {
+      const grid = document.getElementById("projects-grid");
+      grid.innerHTML = `<p class="status-msg">${I18N[currentLang].loading}</p>`;
+      try {
+        const res = await fetch(`./tools.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (!Array.isArray(data)) throw new Error("Invalid JSON array");
+        projectsData = data;
+        hasLoadError = false;
+      } catch (err) {
+        hasLoadError = true;
+      }
+      renderProjects();
+    }
 
     function renderProjects() {
       const grid = document.getElementById("projects-grid");
       const t = I18N[currentLang];
-      grid.innerHTML = PROJECTS.map(p => `
-        <a class="card" href="${p.link}" target="_blank" rel="noopener">
-          <img class="card-img" src="${p.image}" alt="${p.title[currentLang]}" loading="lazy" />
-          <div class="card-body">
-            <span class="card-tag">${p.tag[currentLang]}</span>
-            <h3 class="card-title">${p.title[currentLang]}</h3>
-            <p class="card-desc">${p.desc[currentLang]}</p>
-            <span class="card-link">${t.openText}</span>
-          </div>
-        </a>
-      `).join("");
+
+      if (hasLoadError) {
+        grid.innerHTML = `<p class="status-msg">${t.loadError}</p>`;
+        return;
+      }
+
+      grid.innerHTML = projectsData.map(p => {
+        const tag = (p.tag && (p.tag[currentLang] || p.tag.en || p.tag.ar)) || "";
+        const title = (p.title && (p.title[currentLang] || p.title.en || p.title.ar)) || "";
+        const desc = (p.desc && (p.desc[currentLang] || p.desc.en || p.desc.ar)) || "";
+        return `
+          <a class="card" href="${p.link}" target="_blank" rel="noopener">
+            <img class="card-img" src="${p.image}" alt="${title}" loading="lazy" />
+            <div class="card-body">
+              <span class="card-tag">${tag}</span>
+              <h3 class="card-title">${title}</h3>
+              <p class="card-desc">${desc}</p>
+              <span class="card-link">${t.openText}</span>
+            </div>
+          </a>
+        `;
+      }).join("");
     }
 
     function setLang(lang) {
@@ -510,11 +496,10 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    // دعم فتح قسم المشاريع مباشرة عبر الرابط yourdomain.com/#projects
     if (window.location.hash === "#projects") {
       openProjects();
     }
-    renderProjects();
+    loadProjects();
   </script>
 </body>
 </html>
