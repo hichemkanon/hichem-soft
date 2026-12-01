@@ -1,24 +1,5 @@
 [
   {
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
-    "link": "https://example.com/project-1",
-    "tag": {
-      "ar": "برنامج سطح المكتب",
-      "fr": "Logiciel Bureau",
-      "en": "Desktop App"
-    },
-    "title": {
-      "ar": "مسير المخزون والمبيعات",
-      "fr": "Gestionnaire de Stock & Ventes",
-      "en": "Inventory & Sales Manager"
-    },
-    "desc": {
-      "ar": "برنامج خفيف وسريع لإدارة المحلات التجارية، تتبع الديون، والفواتير بدون تعقيد.",
-      "fr": "Logiciel rapide et simple pour gérer votre magasin, le stock et les crédits clients.",
-      "en": "Fast and lightweight desktop software to manage shop inventory, sales, and customer credits."
-    }
-  },
-  {
     "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
     "link": "https://example.com/project-2",
     "tag": {
